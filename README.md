@@ -6,8 +6,34 @@ A full-stack, AI-powered coding workspace that runs entirely in Docker. Write, r
 ![Docker](https://img.shields.io/badge/Docker-Ready-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 
-<!-- Add screenshots here -->
-<!-- ![Screenshot](docs/screenshot.png) -->
+## Showcase
+
+### Screenshots
+
+<table>
+  <tr>
+    <td><img src="docs/screenshot-3.png" alt="Code Execution" width="400"/></td>
+    <td><img src="docs/screenshot-4.png" alt="AI Agent" width="400"/></td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshot-7.png" alt="Editor & Workspace" width="100"/></td>
+    <td><img src="docs/screenshot-2.png" alt="File Management" width="700"/></td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshot-5.png" alt="AI Code Review" width="400"/></td>
+    <td><img src="docs/screenshot-6.png" alt="AI Chat" width="400"/></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><img src="docs/screenshot-1.png" alt="Prompt Templates" width="400"/></td>
+  </tr>
+</table>
+
+### Demo Videos
+
+- [Demo 1 — Code Execution & Editor](docs/demo-1.webm)
+- [Demo 2 — AI Agent & Chat](docs/demo-2.webm)
+
+> **Note:** If the videos don't render on GitHub, download them from the [`docs/`](docs/) folder.
 
 ## Features
 
